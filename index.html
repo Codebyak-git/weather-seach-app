@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <h1>🌤 Weather App</h1>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="city"
+                    placeholder="Enter city name..."
+                >
+
+                <button onclick="getWeather()">
+                    Search
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Weather Card -->
+        <section class="weather-card">
+
+            <div class="weather-left">
+
+                <img
+                    id="weather-icon"
+                    src="https://openweathermap.org/img/wn/01d@2x.png"
+                    alt="Weather Icon"
+                >
+
+                <h2 id="temperature">--°C</h2>
+
+                <h3 id="city-name">
+                    Search a city
+                </h3>
+
+                <p id="description">
+                    Weather Description
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Weather Details -->
+
+        <section class="details">
+
+            <div class="card">
+                <h4>🌡 Feels Like</h4>
+                <p id="feels-like">--°C</p>
+            </div>
+
+            <div class="card">
+                <h4>💧 Humidity</h4>
+                <p id="humidity">--%</p>
+            </div>
+
+            <div class="card">
+                <h4>💨 Wind</h4>
+                <p id="wind">-- km/h</p>
+            </div>
+
+            <div class="card">
+                <h4>🌍 Pressure</h4>
+                <p id="pressure">-- hPa</p>
+            </div>
+
+        </section>
+
+        <!-- Forecast -->
+
+        
+    <section class="forecast">
+
+    <h2>5-Day Forecast</h2>
+
+    <div class="forecast-container" id="forecast-container">
+        <!-- JavaScript will add forecast cards here -->
+    </div>
+
+</section>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
